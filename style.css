@@ -1,0 +1,62 @@
+:root{
+  --brand:#004C97;
+  --brand-light:#f0f6fb;
+}
+body{
+    background:#f7f9fb;
+    font-family: "Segoe UI", sans-serif;
+}
+.brand-badge{
+  background:#fff; border-radius:1rem; padding:.5rem .75rem;
+  box-shadow:0 2px 8px rgba(0,0,0,.06);
+  color:var(--brand);
+}
+.hero{
+  background: linear-gradient(90deg, #004C97 0%, #0056A6 100%);
+  color:#fff;
+}
+.category-pill input[type="radio"]{
+    display:none;
+}
+.category-pill label{
+  cursor:pointer; border:1px solid #d0d9e6;
+  border-radius:999px; padding:.35rem .8rem;
+  background:#fff; font-size:.9rem;
+}
+.category-pill input[type="radio"]:checked + label{
+  border-color: var(--brand);
+  background: var(--brand-light);
+  color: var(--brand);
+  font-weight:500;
+}
+.slot{
+    cursor:pointer;
+}
+.slot[aria-pressed="true"]{
+    outline:2px solid var(--brand);
+    background:var(--brand-light);
+}
+.results-empty{
+  border:1px dashed #cbd8e8; border-radius:.75rem;
+  padding:1.25rem; background:#fff;
+  text-align:center;
+}
+.card{
+    border-radius:.8rem;
+}
+.btn-primary{
+    background:var(--brand);
+    border-color:var(--brand);
+}
+.btn-primary:hover{
+    background:#0056A6;
+    border-color:#0056A6;
+}
+.btn-outline-primary{
+    color:var(--brand);
+    border-color:var(--brand);
+}
+.btn-outline-primary:hover{
+    background:var(--brand);
+    color:#fff;
+}
